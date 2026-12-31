@@ -12,8 +12,6 @@
 
 - 📫 How to reach me **raomuneeb.gt@gmail.com**
 
-- 📄 Know about [my experiences](https://drive.google.com/file/d/1t3M7DBt7qGmlr4F1k87Ff8v5-Fh2OUDB/view?usp=sharing)
-
 - ⚡ Facts about me; **love travelling, playing cricket and drawing**
 
 <h3 align="left">Connect with me:</h3>
