@@ -4,13 +4,11 @@
 
 ---
 
-- 🔭 I’m currently working on **AI Content Update Tool**
-
-- 🌱 I’m currently learning **DevOps (AWS)**
+- 🔭 I’m currently working on **Qoop.Ai**
 
 - 🤝 I love to **help others to grow**
 
-- 💬 Ask me about **Python, Rust, .Net, C/C++, Typescript, NestJS, NextJS**
+- 💬 Ask me about **System Design and Architecture, AI System Design, Python, FastAPI**
 
 - 📫 How to reach me **raomuneeb.gt@gmail.com**
 
